@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Client Reviews - Prism Production. See what our clients say about our work.">
+  <title>Reviews | Prism Production</title>
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-logo">PRISM</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">PRISM<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="testimonials.html" class="nav-link">Reviews</a>
+        <a href="order.html" class="nav-link">Order</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <button class="btn-careers" id="careersBtn">Careers</button>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section id="testimonials" style="padding-top: 120px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What <span class="highlight">Clients</span> Say</h2>
+        <p class="section-desc">Trusted by brands worldwide. Here's what they have to say.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <img src="assets/images/portfolio_thumbnails/4square-logo.jpg" alt="4square digital.ltd" class="testimonial-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22><rect fill=%22%23141A17%22 width=%2280%22 height=%2280%22/><text fill=%22%2300FF66%22 font-size=%2210%22 x=%2210%22 y=%2245%22>4square</text></svg>'">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-rating">4.7 / 5.0</div>
+          <p class="testimonial-text">"Prism Production exceeded our expectations. The attention to detail and creative vision brought our brand story to life. Highly recommend their video editing services."</p>
+          <p class="testimonial-reviewer">— 4square digital.ltd</p>
+        </div>
+        <div class="testimonial-card reveal">
+          <img src="assets/images/portfolio_thumbnails/orants-logo.jpg" alt="Orants AI" class="testimonial-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22><rect fill=%22%23141A17%22 width=%2280%22 height=%2280%22/><text fill=%22%2300FF66%22 font-size=%2210%22 x=%2215%22 y=%2245%22>Orants</text></svg>'">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-rating">4.9 / 5.0</div>
+          <p class="testimonial-text">"Outstanding motion graphics and professional workflow. The team at Prism truly understands modern design aesthetics. A pleasure to work with!"</p>
+          <p class="testimonial-reviewer">— Orants AI</p>
+        </div>
+        <div class="testimonial-card reveal">
+          <img src="assets/images/portfolio_thumbnails/marketingpoet-logo.jpg" alt="The Marketing Poet" class="testimonial-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22><rect fill=%22%23141A17%22 width=%2280%22 height=%2280%22/><text fill=%22%2300FF66%22 font-size=%2210%22 x=%2210%22 y=%2245%22>TMP</text></svg>'">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-rating">5.0 / 5.0</div>
+          <p class="testimonial-text">"Absolute perfection! The team delivered our brand video ahead of schedule with zero compromises on quality. Their cinematic approach is unmatched."</p>
+          <p class="testimonial-reviewer">— The Marketing Poet</p>
+        </div>
+        <div class="testimonial-card reveal">
+          <img src="assets/images/portfolio_thumbnails/eventastik-logo.jpg" alt="Event Astik" class="testimonial-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22><rect fill=%22%23141A17%22 width=%2280%22 height=%2280%22/><text fill=%22%2300FF66%22 font-size=%2210%22 x=%2210%22 y=%2245%22>Event</text></svg>'">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-rating">5.0 / 5.0</div>
+          <p class="testimonial-text">"Prism Production transformed our event footage into a cinematic highlight reel. Every frame was polished to perfection. Thank you for the incredible work!"</p>
+          <p class="testimonial-reviewer">— Event Astik</p>
+        </div>
+      </div>
+
+      <div class="review-form reveal">
+        <h3>Leave a <span class="highlight">Review</span></h3>
+        <form id="reviewForm">
+          <div class="form-group">
+            <label for="reviewName">Your Name / Company</label>
+            <input type="text" id="reviewName" placeholder="e.g., Your Company Ltd." required>
+          </div>
+          <div class="form-group">
+            <label for="reviewRating">Rating</label>
+            <select id="reviewRating" required>
+              <option value="">Select rating</option>
+              <option value="5">★★★★★ (5.0)</option>
+              <option value="4.5">★★★★☆ (4.5)</option>
+              <option value="4">★★★★☆ (4.0)</option>
+              <option value="3.5">★★★☆☆ (3.5)</option>
+              <option value="3">★★★☆☆ (3.0)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="reviewText">Your Review</label>
+            <textarea id="reviewText" placeholder="Share your experience working with Prism Production..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Submit Review</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="careers-modal" id="careersModal">
+    <div class="modal-overlay" onclick="closeCareersModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeCareersModal()"><i class="fas fa-times"></i></button>
+      <div class="careers-modal-icon">🚀</div>
+      <h2>Coming Soon!</h2>
+      <p>We're building something amazing. Career opportunities at Prism Production will be announced soon. Stay tuned!</p>
+      <button class="btn-primary" onclick="closeCareersModal()">Got it!</button>
+    </div>
+  </div>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>PRISM<span style="color: var(--text-white);">.</span></h3>
+          <p>Seven Minds, Infinite Perspectives, One Masterpiece. Based in India, delivering globally.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/prism_production7?igsh=MXhtYXlwamNhMzdhdg==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/prism-production07/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com/@PrismProduction7" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="process.html">Our Process</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="order.html">Order Now</a>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <a href="services.html">Video Editing</a>
+          <a href="services.html">3D Modeling</a>
+          <a href="services.html">Motion Graphics</a>
+          <a href="services.html">Web Development</a>
+          <a href="services.html">App Development</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="mailto:prismproduction7@gmail.com"><i class="fas fa-envelope" style="margin-right: 8px;"></i>prismproduction7@gmail.com</a>
+          <a href="tel:+917858944993"><i class="fas fa-phone" style="margin-right: 8px;"></i>+91 78589 44993</a>
+          <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i>India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 <span class="highlight">Prism Production</span>. All rights reserved. Crafted with ❤️ by the 7 Friends.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

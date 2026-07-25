@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Prism Production. Get in touch for video editing, 3D modeling, motion graphics and more.">
+  <title>Contact Us | Prism Production</title>
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .contact-info-card {
+      background: var(--card-dark);
+      border: 1px solid rgba(0, 255, 102, 0.08);
+      border-radius: var(--radius-md);
+      padding: 35px;
+    }
+    .contact-info-card h3 {
+      color: var(--neon-mint);
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 20px;
+      color: var(--text-silver);
+    }
+    .contact-info-item i {
+      color: var(--neon-mint);
+      font-size: 1.3rem;
+      margin-top: 3px;
+      width: 24px;
+    }
+    .contact-info-item a {
+      color: var(--text-silver);
+    }
+    .contact-info-item a:hover {
+      color: var(--neon-mint);
+    }
+    .contact-form-card {
+      background: var(--card-dark);
+      border: 1px solid rgba(0, 255, 102, 0.08);
+      border-radius: var(--radius-md);
+      padding: 35px;
+    }
+    .contact-form-card h3 {
+      color: var(--neon-mint);
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-logo">PRISM</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">PRISM<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="testimonials.html" class="nav-link">Reviews</a>
+        <a href="order.html" class="nav-link">Order</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <button class="btn-careers" id="careersBtn">Careers</button>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section id="contact" style="padding-top: 120px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title"><span class="highlight">Contact</span> Us</h2>
+        <p class="section-desc">Have a project in mind? We'd love to hear from you. Reach out and let's create something amazing together.</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-info-card">
+          <h3><i class="fas fa-info-circle"></i> Contact Information</h3>
+          <div class="contact-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong style="color: var(--text-white);">Email:</strong><br>
+              <a href="mailto:prismproduction7@gmail.com">prismproduction7@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong style="color: var(--text-white);">Phone:</strong><br>
+              <a href="tel:+917858944993">+91 78589 44993</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong style="color: var(--text-white);">Location:</strong><br>
+              India
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong style="color: var(--text-white);">Response Time:</strong><br>
+              Within 24 hours
+            </div>
+          </div>
+          <div class="footer-socials" style="margin-top: 25px; justify-content: flex-start;">
+            <a href="https://www.instagram.com/prism_production7?igsh=MXhtYXlwamNhMzdhdg==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/prism-production07/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com/@PrismProduction7" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3><i class="fas fa-paper-plane"></i> Send a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input type="email" id="contactEmail" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" placeholder="What's this about?" required>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" placeholder="Tell us about your project..." required style="min-height: 120px;"></textarea>
+            </div>
+            <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="careers-modal" id="careersModal">
+    <div class="modal-overlay" onclick="closeCareersModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeCareersModal()"><i class="fas fa-times"></i></button>
+      <div class="careers-modal-icon">🚀</div>
+      <h2>Coming Soon!</h2>
+      <p>We're building something amazing. Career opportunities at Prism Production will be announced soon. Stay tuned!</p>
+      <button class="btn-primary" onclick="closeCareersModal()">Got it!</button>
+    </div>
+  </div>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>PRISM<span style="color: var(--text-white);">.</span></h3>
+          <p>Seven Minds, Infinite Perspectives, One Masterpiece. Based in India, delivering globally.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/prism_production7?igsh=MXhtYXlwamNhMzdhdg==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/prism-production07/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com/@PrismProduction7" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="process.html">Our Process</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="order.html">Order Now</a>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <a href="services.html">Video Editing</a>
+          <a href="services.html">3D Modeling</a>
+          <a href="services.html">Motion Graphics</a>
+          <a href="services.html">Web Development</a>
+          <a href="services.html">App Development</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="mailto:prismproduction7@gmail.com"><i class="fas fa-envelope" style="margin-right: 8px;"></i>prismproduction7@gmail.com</a>
+          <a href="tel:+917858944993"><i class="fas fa-phone" style="margin-right: 8px;"></i>+91 78589 44993</a>
+          <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i>India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 <span class="highlight">Prism Production</span>. All rights reserved. Crafted with ❤️ by the 7 Friends.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
